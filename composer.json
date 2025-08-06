@@ -1,0 +1,21 @@
+{
+  "name": "admin/product_orders",
+  "description": "Manage customer product orders, including creation, tracking, and updating order statuses.",
+  "type": "library",
+  "version": "1.0.0",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "admin\\product_orders\\": "src/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "admin\\product_orders\\OrderModuleServiceProvider"
+      ]
+    }
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true
+}
